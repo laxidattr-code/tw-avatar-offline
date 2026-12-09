@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "canvas_size": [
+    128,
+    128
+  ],
+  "character": {
+    "id": "char-001",
+    "name": "キャラクター",
+    "image_path": "images/character.png",
+    "position": [
+      32,
+      32
+    ],
+    "head_anchor": [
+      32,
+      20
+    ]
+  },
+  "hats": [
+    {
+      "id": "hat-a",
+      "name": "帽子A",
+      "image_path": "images/hat_a.png",
+      "attachment_anchor": [
+        16,
+        24
+      ]
+    },
+    {
+      "id": "hat-b",
+      "name": "帽子B",
+      "image_path": "images/hat_b.png",
+      "attachment_anchor": [
+        16,
+        24
+      ]
+    }
+  ]
+}

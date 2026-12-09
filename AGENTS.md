@@ -1,4 +1,6 @@
-# このプロジェクトの GitHub 運用
+# このプロジェクトの開発と GitHub 運用
+
+Bonsaiへの委譲は、入出力とテストが明確な小さな部品に絞る。設計、画面と部品の統合、デバッグ、最終検証はメインのエージェントが担当する。
 
 - このプロジェクトの GitHub 操作には TW 専用アカウント `laxidattr-code` だけを使う。ほかのアカウントで代行しない。
 - コミットの作成前に、リポジトリローカルの `user.name` が `laxidattr-code`、`user.email` が `366806046+laxidattr-code@users.noreply.github.com` であることを確かめる。Git のグローバル設定は変更しない。
