@@ -1,38 +1,74 @@
-# テイルズウィーバー アバターシミュレーター 日本語版（非公式・ローカル版）
+# アバターシミュレーター 日本語版（非公式・オフライン版）
 
-元の韓国語版シミュレーター（TalesDB）のデータを流用した、日本語UIのオフライン版です。うちうちでの再利用用リポジトリです。
+TalesWeaver アバターシミュレーター（TalesDB）の日本語ローカル版です。
+元のデータをそのまま流用し、UIは日本語のみです。
 
-## 使い方
+## 対応状況
 
-1. 配布ZIP（`avatar-simulator-ja-local.zip`、約184MB）を入手し、完全に展開します。ZIPの中から直接開くと画像が表示されません。
-2. 展開したフォルダ内の `index.html` をChromeで開きます。`index.html` と同じ場所に `data` フォルダがある状態で開いてください。`index.html` だけを移動しないでください。
-3. ネット接続や元のシミュレーターは不要です。
+- ベンヤ（13）… 表示できます（全数監査で欠落ゼロ）
+- イソレット（14）… 表示できます（全数監査で欠落ゼロ）
+- リーチェ（17）… 表示できます（全数監査で欠落ゼロ）
+- ボリス（1）… animのみ、tex未取得のため試着表示できません
+- その他のキャラ … データ未取得のため、キャラクター選択で無効化（グレースケール）
 
-## 現在の対応状況
+アイテム名・ヘア名は日本語表示です。公式日本語名が確認できた97点は
+「公式」バッジ付き、それ以外は韓国語からの翻訳で、ゲーム内表記と
+異なる場合があります。辞書は `avatar-name-translations.json` です。
 
-- 試着表示できるキャラ：ベンヤ、イソレット（全数監査で anim / tex / 染色用idx の欠落ゼロ確認済み）
-- 他の17キャラ：データ未取得のため、キャラ選択でグレースケール・選択不可になっています
-- アイテム5,846点＋ヘア245点を日本語化済み（公式日本語名が確認できた97点は「公式」バッジ付き、他は韓国語からの翻訳でゲーム内表記と異なる場合があります）
-- UIに韓国語表示はありません。検索は日本語名・アイテムIDでできます
-- 染色（ヘア／基本衣装／拡張衣装／カラコン・リップ）、PNG保存はChromeの `file://` 環境で動作するよう対策済みです
+## ローカルで開く
 
-## リポジトリの中身
+`index.html` と同じ場所に `data/` フォルダがある状態で、
+`index.html` を Chrome で開いてください。サーバー不要・完全オフラインです。
+ZIPの中から直接開いたり、`index.html` だけを移動したりしないでください。
 
-- `index.html` — シミュレーター本体（メタデータ埋め込み済み）
-- `avatar-name-translations.json` — アイテム／ヘア名の日韓対応辞書（公式名は出典URL付き）
-- `tools/isolet-oneshot-snippet.js` — キャラデータ一発取得スニペットの例
+## GitHub Pages で公開する
 
-画像データ（`data/` フォルダ、約300MB）と配布ZIPは容量のためリポジトリに含めていません。ZIPは別途配布するか、GitHub Releasesに手動で添付してください（Releases → Draft a new release → ZIPを添付）。
+このリポジトリのルートに `index.html` と `data/` がある状態で、
+GitHub の Settings → Pages → Build and deployment で
+「Deploy from a branch」、ブランチ `main` / フォルダ `/ (root)` を選ぶと、
+`https://laxidattr-code.github.io/tw-avatar-offline/` で表示できます。
 
-## キャラデータの追加手順
+注意:
+- リポジトリが private の場合、GitHub Free では Pages を使えません
+  （public リポジトリが必要）。private のまま公開するには
+  GitHub Pro 以上のプランが必要です。
+- private リポジトリから公開しても、Pages サイト自体は
+  URLを知っていれば誰でも開ける状態になります
+  （サイト自体を非公開にするのは Enterprise Cloud の組織のみ）。
+- `data/` は約330MB・約1.7万ファイルあります。git push する場合は
+  時間がかかります。1ファイル100MB制限には触れません。
 
-1. 元のシミュレーターをChromeで開き、DevToolsのConsoleを開きます（貼り付け警告が出たら `allow pasting` と入力）。
-2. 一発取得スニペットを1回貼り付けます。不足anim（本体・武器を持つ体・髪なし版・目／リップ・変身マント等の切り替え先を含む）を列挙し、texと染色用idxまで自動でダウンロードします。Chromeが複数ファイルのダウンロード許可を聞いてきたら許可してください。
-3. 取得はゆっくり行い、403が出たら即停止します（再読み込みを繰り返さない）。
-4. ダウンロードされた `*.json.gz` を組み込み、全数監査（参照anim／tex／idxの欠落ゼロ）を確認してからZIPを作り直します。texは `data/tex/<id>.js` 形式（base64埋め込み）に変換します。PNG保存と染色が `file://` で動くために必要な形式です。
+### ローカルから push する場合
+
+```sh
+git init
+git add -A
+git commit -m "Japanese avatar simulator: Benya/Isolet/Liche"
+git branch -M main
+git remote add origin https://github.com/laxidattr-code/tw-avatar-offline.git
+git push -u origin main --force
+```
+
+既存リポジトリを置き換える場合は `--force` が必要です。
+push 後、上記の Pages 設定を行ってください。
+
+## データ追加手順
+
+キャラ追加は、元のシミュレーターの Console に
+`tools/*-oneshot-snippet.js` のような一発取得スニペットを1回貼り、
+ダウンロードされた `*-anim.json.gz` / `*-tex-*.json.gz` を取り込みます。
+取得時は間隔を空け、403が出たら即停止して数分待ってください
+（idxの403は染色対象外としてスキップ）。
+
+監査では、アイテム／ヘアのanimだけでなく、切り替え先データ
+（weapon_body全キー、拡張衣装の髪なし版、目・リップ、変身マント、
+足跡、汎用anim）と、既存animが参照するtex・染色用idxまで
+全数列挙して欠落ゼロを確認してから、キャラを有効化してください。
+tex/idxは base64 埋め込みJS形式（`data/tex/<id>.js` / `<id>.idx.js`）で
+置く必要があります（Chrome file:// でのPNG保存・染色対応のため）。
 
 ## 注意
 
-- 本プロジェクトは非公式です。TalesDBおよびNEXONの公式プロジェクトではありません。
-- ゲーム画像の権利はNEXON Koreaにあります。データの再配布は行わないでください。
-- ファイル名は文字化け防止のため英字・数字のみにしています。ZIPは入れ子なし（展開するとすぐ `index.html`）です。
+非公式のファンメイド・シミュレーターです。Nexon Koreaとは関係ありません。
+画像の著作権はNexon Koreaに帰属します。データ出典: TalesDB
+https://talesdb.xyz/simulator/avatar/
