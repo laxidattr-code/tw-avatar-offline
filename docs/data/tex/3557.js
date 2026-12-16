@@ -1,0 +1,1 @@
+window.__TW_IMG__=window.__TW_IMG__||{};window.__TW_IMG__["tex/3557"]="UklGRlgAAABXRUJQVlA4TEsAAAAv/4AAECdAkG0zsEnN+AAHIsi2mdL8gXaLE2YbTWnwY7rvIcx/AHy/WZeCoraNpLkYDIGLwWgBVMufWv8R/Z8AxK8Q5rfPkhoUwh0A";

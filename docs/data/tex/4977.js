@@ -1,0 +1,1 @@
+window.__TW_IMG__=window.__TW_IMG__||{};window.__TW_IMG__["tex/4977"]="UklGRtgAAABXRUJQVlA4TMsAAAAv/wAEEI+gFgDAZAA7uxsipSY9hQQxEgBJxaZNItHIBS/4/4MTjARMg0QOeUn/Ds+FnP9AScazga/IP8DmxrJk1WSBIWZAITArdY2tcoB+cCMAbdykIVDLR1v0/+92Zo3o/wT0X4AdPcYcym5yMjiAHM6NLNt+x8Zplwjer4eJcXoK+KxbVUJejzwFnN9GgcUrrqssCp/vhihXYCyicNYBNK0nroaqdK8NaHqyA+fzugmq7MkOnW/bLrJj8yCBzp2TE528xhzZNYFOHQA=";

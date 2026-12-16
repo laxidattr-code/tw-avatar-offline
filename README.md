@@ -40,34 +40,11 @@ ZIPの中から直接開いたり、`index.html` だけを移動したりしな�
 
 ## GitHub Pages で公開する
 
-このリポジトリのルートに `index.html` と `data/` がある状態で、
-GitHub の Settings → Pages → Build and deployment で
-「Deploy from a branch」、ブランチ `main` / フォルダ `/ (root)` を選ぶと、
-`https://laxidattr-code.github.io/tw-avatar-offline/` で表示できます。
+公開用のブラウザ版は `docs/` にあります。GitHub の **Settings → Pages → Build and deployment** で、公開元を **Deploy from a branch**、ブランチとフォルダを **main /docs** に設定します。公開後は <https://laxidattr-code.github.io/tw-avatar-offline/> から利用できます。
 
-注意:
-- リポジトリが private の場合、GitHub Free では Pages を使えません
-  （public リポジトリが必要）。private のまま公開するには
-  GitHub Pro 以上のプランが必要です。
-- private リポジトリから公開しても、Pages サイト自体は
-  URLを知っていれば誰でも開ける状態になります
-  （サイト自体を非公開にするのは Enterprise Cloud の組織のみ）。
-- `data/` は約330MB・約1.7万ファイルあります。git push する場合は
-  時間がかかります。1ファイル100MB制限には触れません。
-
-### ローカルから push する場合
-
-```sh
-git init
-git add -A
-git commit -m "Japanese avatar simulator: Boris/Benya/Isolet/Liche"
-git branch -M main
-git remote add origin https://github.com/laxidattr-code/tw-avatar-offline.git
-git push -u origin main --force
-```
-
-既存リポジトリを置き換える場合は `--force` が必要です。
-push 後、上記の Pages 設定を行ってください。
+- 画像やアニメーションは `docs/data/` から読み込みます。デスクトップ用の実行ファイルは不要です。
+- Pages の URL から開く場合、以前のローカル版で保存したマイコーデは自動では引き継がれません。必要に応じて JSON で移してください。
+- 更新するときは既存の履歴を残し、通常のコミットで反映してください。
 
 ## データ追加手順
 

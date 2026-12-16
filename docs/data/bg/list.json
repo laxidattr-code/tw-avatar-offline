@@ -1,0 +1,100 @@
+{
+ "size": [
+  800,
+  960
+ ],
+ "list": [
+  {
+   "key": "narvik-plaza",
+   "name": "ナルビク広場",
+   "map": 45,
+   "name_ko": "나르비크 광장",
+   "name_ja": "ナルビク広場"
+  },
+  {
+   "key": "narvik-fleamarket",
+   "name": "ナルビクフリーマーケット",
+   "map": 223,
+   "name_ko": "나르비크 플리마켓",
+   "name_ja": "ナルビクフリーマーケット"
+  },
+  {
+   "key": "narvik-mansion",
+   "name": "ナルビク大邸宅廊下",
+   "map": 104,
+   "name_ko": "나르비크 대저택 복도",
+   "name_ja": "ナルビク大邸宅廊下"
+  },
+  {
+   "key": "roshu-store",
+   "name": "ロシュの万物商",
+   "map": 52,
+   "name_ko": "로슈의 만물상",
+   "name_ja": "ロシュの万物商"
+  },
+  {
+   "key": "klad-inn",
+   "name": "クラド旅館",
+   "map": 42,
+   "name_ko": "클라드 여관",
+   "name_ja": "クラド旅館"
+  },
+  {
+   "key": "klad-fleamarket",
+   "name": "クラドフリーマーケット",
+   "map": 236,
+   "name_ko": "클라드 플리마켓",
+   "name_ja": "クラドフリーマーケット"
+  },
+  {
+   "key": "jabarai-magic",
+   "name": "ジャバライ魔法商店",
+   "map": 62,
+   "name_ko": "자바라이 마법상점",
+   "name_ja": "ジャバライ魔法商店"
+  },
+  {
+   "key": "raidia-2",
+   "name": "ライディア",
+   "map": 75,
+   "name_ko": "라이디아",
+   "name_ja": "ライディア"
+  },
+  {
+   "key": "forest-trail",
+   "name": "森の中の小道",
+   "map": 49,
+   "name_ko": "숲속의 오솔길",
+   "name_ja": "森の中の小道"
+  },
+  {
+   "key": "selbas-entrance",
+   "name": "セルバス平原入口",
+   "map": 128,
+   "name_ko": "셀바스 평원 입구",
+   "name_ja": "セルバス平原入口"
+  },
+  {
+   "key": "sand-village",
+   "name": "砂の村",
+   "map": 93,
+   "name_ko": "모래 마을",
+   "name_ja": "砂の村"
+  },
+  {
+   "key": "black-fog-cave",
+   "name": "黒霧の洞窟",
+   "map": 210,
+   "name_ko": "검은안개 동굴",
+   "name_ja": "黒霧の洞窟"
+  },
+  {
+   "key": "rune-floor",
+   "name": "文様広場",
+   "map": 228,
+   "name_ko": "문양 광장",
+   "name_ja": "文様広場"
+  }
+ ],
+ "note": "key.jpg = ゲームマップを実寸（1:1）で切り取った背景、中央がキャラクターの位置。key-card.jpg = カード枠（3:4）に合わせた小さい画像。name = 日本語名、name_ko = 韓国語名"
+}
