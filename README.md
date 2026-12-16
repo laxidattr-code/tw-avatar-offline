@@ -8,7 +8,8 @@ TalesWeaver アバターシミュレーター（TalesDB）の日本語ローカ�
 - ベンヤ（13）… 表示できます（全数監査で欠落ゼロ）
 - イソレット（14）… 表示できます（全数監査で欠落ゼロ）
 - リーチェ（17）… 表示できます（全数監査で欠落ゼロ）
-- ボリス（1）… animのみ、tex未取得のため試着表示できません
+- ボリス（1）… 表示できます（全数監査で欠落ゼロ）
+- ルシアン（0）… anim取得済み、tex 233件・染色用idx 13件が未取得（403対策で分割取得中）
 - その他のキャラ … データ未取得のため、キャラクター選択で無効化（グレースケール）
 
 アイテム名・ヘア名は日本語表示です。公式日本語名が確認できた97点は
@@ -43,7 +44,7 @@ GitHub の Settings → Pages → Build and deployment で
 ```sh
 git init
 git add -A
-git commit -m "Japanese avatar simulator: Benya/Isolet/Liche"
+git commit -m "Japanese avatar simulator: Boris/Benya/Isolet/Liche"
 git branch -M main
 git remote add origin https://github.com/laxidattr-code/tw-avatar-offline.git
 git push -u origin main --force
