@@ -68,15 +68,15 @@
   },
   "1006071": {
    "ko": "덕워리어 필드 변신 망토",
-   "ja": "ダックウォリアーフィールド変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "平原ダックウォーリア変身マント",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1006072": {
    "ko": "미네 변신 망토",
    "ja": "ミネ変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1006073": {
    "ko": "샤피어 변신 망토",
@@ -255,20 +255,20 @@
   "1017130": {
    "ko": "할로윈 펌프킨 변신 망토",
    "ja": "ハロウィンパンプキン変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1017131": {
    "ko": "할로윈 윙키 변신 망토",
    "ja": "ハロウィンウィンキー変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1017132": {
    "ko": "할로윈 스켈레톤 변신 망토",
    "ja": "ハロウィンスケルトン変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1017147": {
    "ko": "빌헤르미나 변신망토",
@@ -297,20 +297,20 @@
   "1020081": {
    "ko": "할로윈 매지션 변신망토",
    "ja": "ハロウィンマジシャン変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1020082": {
    "ko": "할로윈 크라운 변신망토",
    "ja": "ハロウィンクラウン変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1020083": {
    "ko": "할로윈 Demon 변신망토",
-   "ja": "ハロウィンDemon変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "ハロウィンデーモン変身マント",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1020741": {
    "ko": "골드 젤리삐 변신 망토",
@@ -476,9 +476,9 @@
   },
   "1026520": {
    "ko": "어린 지나파 변신 망토",
-   "ja": "幼いジナパ変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "ちっちゃなジナパ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152056"
   },
   "1026521": {
    "ko": "울리히 변신 망토",
@@ -494,9 +494,9 @@
   },
   "1026523": {
    "ko": "어린 울리히 변신 망토",
-   "ja": "幼いウルリッヒ変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "ちっちゃなウルリッヒ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152056"
   },
   "1026525": {
    "ko": "브덴느 변신 망토",
@@ -705,14 +705,14 @@
   "1029966": {
    "ko": "안나루티카 변신 망토",
    "ja": "アンナルティカ変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=148101"
   },
   "1029967": {
    "ko": "브리오니아 변신 망토",
    "ja": "ブリオニア変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=148101"
   },
   "1030078": {
    "ko": "코볼트 감시병 변신망토",
@@ -771,8 +771,8 @@
   "1032400": {
    "ko": "르미에라 변신 망토",
    "ja": "ルミエラ変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=148626"
   },
   "1032401": {
    "ko": "매혹의 르미에라 변신 망토",
@@ -1064,9 +1064,9 @@
   },
   "1036004": {
    "ko": "♣ 라면",
-   "ja": "♣ラーメン",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ラーメンどんぶり",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=148051&p=2"
   },
   "1036006": {
    "ko": "♣ 스프라이트 모자",
@@ -1119,8 +1119,8 @@
   "1036025": {
    "ko": "♣ 허스키 모자",
    "ja": "♣ハスキー帽子",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036035": {
    "ko": "♣ 고양이 인형 모자",
@@ -1408,9 +1408,9 @@
   },
   "1036123": {
    "ko": "♣ 사과나무 모자",
-   "ja": "♣リンゴの木帽子",
-   "official": false,
-   "source": "translation"
+   "ja": "♣林檎の木帽子",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036124": {
    "ko": "♣ 블랙 리본 미니 햇",
@@ -1552,15 +1552,15 @@
   },
   "1036154": {
    "ko": "♣ 다람쥐 귀",
-   "ja": "♣リス耳",
-   "official": false,
-   "source": "translation"
+   "ja": "♣シマリスの耳",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036155": {
    "ko": "♣ 봉봉 베레모",
-   "ja": "♣ボンボンベレー帽",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ボンボンベレー",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036157": {
    "ko": "♣ 검은 고양이 귀",
@@ -1733,8 +1733,8 @@
   "1036193": {
    "ko": "♣ 천사의 티아라",
    "ja": "♣天使のティアラ",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036194": {
    "ko": "♣ 이블 위저드 햇",
@@ -1828,9 +1828,9 @@
   },
   "1036218": {
    "ko": "♣ 토끼 귀마개",
-   "ja": "♣ウサギ耳あて",
-   "official": false,
-   "source": "translation"
+   "ja": "♣うさみみイヤーマフ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random01.aspx?sn=266"
   },
   "1036220": {
    "ko": "♣ 고적대 모자",
@@ -1938,9 +1938,9 @@
   },
   "1036245": {
    "ko": "♣ 가시 왕관",
-   "ja": "♣トゲ王冠",
-   "official": false,
-   "source": "translation"
+   "ja": "♣荊棘の冠",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random01.aspx?sn=266"
   },
   "1036246": {
    "ko": "♣ 늘어진 얼룩고양이",
@@ -3129,8 +3129,8 @@
   "1036582": {
    "ko": "♣ 봉봉 케이프",
    "ja": "♣ボンボンケープ",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036583": {
    "ko": "♣ 골든 폭스 머플러",
@@ -3182,15 +3182,15 @@
   },
   "1036591": {
    "ko": "♣ 얼음 결정 머리 장식",
-   "ja": "♣氷結晶頭装飾",
-   "official": false,
-   "source": "translation"
+   "ja": "♣氷結晶の髪飾り",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036592": {
    "ko": "♣ 반야",
-   "ja": "♣般若",
-   "official": false,
-   "source": "translation"
+   "ja": "♣般若の面",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036593": {
    "ko": "♣ 아프간 스톨",
@@ -3424,8 +3424,8 @@
   "1036641": {
    "ko": "♣ 방울 리본",
    "ja": "♣鈴リボン",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036642": {
    "ko": "♣ 데스메탈 크로스",
@@ -3689,8 +3689,8 @@
   "1036698": {
    "ko": "♣ 모자이크",
    "ja": "♣モザイク",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=148051&p=2"
   },
   "1036699": {
    "ko": "♣ 별 목걸이",
@@ -4398,9 +4398,9 @@
   },
   "1036859": {
    "ko": "♣ 큰 리본",
-   "ja": "♣大きいリボン",
-   "official": false,
-   "source": "translation"
+   "ja": "♣大きなリボン",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=148051&p=2"
   },
   "1036861": {
    "ko": "♣ 코로나 링크",
@@ -4416,9 +4416,9 @@
   },
   "1036865": {
    "ko": "♣ 코타츠",
-   "ja": "♣こたつ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ぬくぬくこたつ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=148051&p=2"
   },
   "1036871": {
    "ko": "♣ 화려한 나들이",
@@ -4543,8 +4543,8 @@
   "1036918": {
    "ko": "♣ 크리스탈 윙",
    "ja": "♣クリスタルウィング",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036919": {
    "ko": "♣ 타이거 망토",
@@ -5999,8 +5999,8 @@
   "1037240": {
    "ko": "♣ 요정",
    "ja": "♣妖精",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1037241": {
    "ko": "♣ 그림 리퍼",
@@ -6174,9 +6174,9 @@
   },
   "1037384": {
    "ko": "할로윈 블러디 돌 변신 망토",
-   "ja": "ハロウィンブラッディ石変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "ハロウィンブラッディ変身マント",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1037385": {
    "ko": "♣ 금기의 마도서",
@@ -7559,9 +7559,9 @@
   },
   "1037675": {
    "ko": "♣ 두둥 발자국",
-   "ja": "♣ドドン足あと",
-   "official": false,
-   "source": "translation"
+   "ja": "♣擬音語の足あと",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random01.aspx?sn=193"
   },
   "1037676": {
    "ko": "♣ 화살표 발자국",
@@ -8291,9 +8291,9 @@
   },
   "1037796": {
    "ko": "♣ 유령삐 발자국",
-   "ja": "♣幽霊ッピ足あと",
-   "official": false,
-   "source": "translation"
+   "ja": "♣怨恨ゼリッピーの足あと",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random01.aspx?sn=240"
   },
   "1037797": {
    "ko": "♣ 추억빛 발자국",
@@ -8315,9 +8315,9 @@
   },
   "1037800": {
    "ko": "♣ 할로윈 발자국",
-   "ja": "♣ハロウィン足あと",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ハロウィンの足あと",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1037801": {
    "ko": "♣ 러브 클로버 발자국",
@@ -8976,21 +8976,21 @@
   },
   "1038083": {
    "ko": "♣ 할로윈 햇",
-   "ja": "♣ハロウィンハット",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ハロウィン魔法帽",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1038084": {
    "ko": "♣ 할로윈 케이프",
-   "ja": "♣ハロウィンケープ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ハロウィン魔法ケープ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1038085": {
    "ko": "♣ 할로윈 브룸",
-   "ja": "♣ハロウィンブルーム",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ハロウィン魔法のホウキ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1038086": {
    "ko": "♣ 할로윈",
@@ -9078,9 +9078,9 @@
   },
   "1038106": {
    "ko": "♣ 트로피칼 후르츠",
-   "ja": "♣トロピカルフルーツ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣トロピカルフルーツの足あと",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random01.aspx?sn=114"
   },
   "1038107": {
    "ko": "♣ 방글방글 해파리",
@@ -9223,8 +9223,8 @@
   "1038130": {
    "ko": "♣ 배회하는 영혼",
    "ja": "♣徘徊する魂",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149914"
   },
   "1038137": {
    "ko": "♣ 폴리스 실드",
@@ -9672,9 +9672,9 @@
   },
   "1038274": {
    "ko": "♣ 체셔 고양이 귀",
-   "ja": "♣チェシャ猫耳",
-   "official": false,
-   "source": "translation"
+   "ja": "♣チェシャ耳ピアス",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038275": {
    "ko": "♣ 신드바드의 터번",
@@ -9696,15 +9696,15 @@
   },
   "1038278": {
    "ko": "♣ 체셔 고양이 넥타이",
-   "ja": "♣チェシャ猫ネクタイ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣紫縞のタイ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038279": {
    "ko": "♣ 체셔 고양이 꼬리",
-   "ja": "♣チェシャ猫しっぽ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣紫狸の尻尾",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038280": {
    "ko": "♣ 아라비안 클로크",
@@ -9744,9 +9744,9 @@
   },
   "1038290": {
    "ko": "♣ 치킨 스쿨 베레모",
-   "ja": "♣チキンスクールベレー帽",
-   "official": false,
-   "source": "translation"
+   "ja": "♣鶏ベレー帽",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038291": {
    "ko": "♣ 치킨 스쿨 케이프",
@@ -9756,15 +9756,15 @@
   },
   "1038292": {
    "ko": "♣ 치킨 스쿨 유니폼",
-   "ja": "♣チキンスクールユニフォーム",
-   "official": false,
-   "source": "translation"
+   "ja": "♣スクールユニフォーム",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038293": {
    "ko": "♣ 치킨 스쿨 북",
-   "ja": "♣チキンスクール太鼓",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ブックッション",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038294": {
    "ko": "♣ 달걀 머리 장식",
@@ -9792,21 +9792,21 @@
   },
   "1038302": {
    "ko": "♣ 물방울 머리 장식",
-   "ja": "♣水しずく頭装飾",
-   "official": false,
-   "source": "translation"
+   "ja": "♣レインドロップカチューシャ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038303": {
    "ko": "♣ 레인코트 케이프",
-   "ja": "♣レインコートケープ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣レインポンチョ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038304": {
    "ko": "♣ 노란색 우산",
-   "ja": "♣黄色傘",
-   "official": false,
-   "source": "translation"
+   "ja": "♣黄色い傘",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038305": {
    "ko": "♣ 물장난 젤리삐",
@@ -9914,8 +9914,8 @@
   "1038340": {
    "ko": "♣ 헌팅캡",
    "ja": "♣ハンティングキャップ",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1038343": {
    "ko": "♣ 눈사람 일대기 발자국",
@@ -10766,9 +10766,9 @@
   },
   "1038542": {
    "ko": "♣ 플레어 발자국",
-   "ja": "♣フレア足あと",
-   "official": false,
-   "source": "translation"
+   "ja": "♣閃光の足あと",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random01.aspx?sn=193"
   },
   "1038543": {
    "ko": "♣ 영혼 불꽃 발자국",
@@ -11007,8 +11007,8 @@
   "1038633": {
    "ko": "♣ 하프 헬멧",
    "ja": "♣ハーフヘルメット",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1038634": {
    "ko": "♣ 윙 오브 메모리얼",
@@ -11175,9 +11175,9 @@
   },
   "1038680": {
    "ko": "♣ 스프링 크라운",
-   "ja": "♣スプリングクラウン",
-   "official": false,
-   "source": "translation"
+   "ja": "♣フラワークラウン",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038681": {
    "ko": "♣ 플라워 브로치",
@@ -11188,15 +11188,15 @@
   },
   "1038682": {
    "ko": "♣ 스프링 가든",
-   "ja": "♣スプリングガーデン",
-   "official": false,
-   "source": "translation"
+   "ja": "♣スプリングガーデンウィング",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038683": {
    "ko": "♣ 꽃밭에서",
-   "ja": "♣花畑で",
-   "official": false,
-   "source": "translation"
+   "ja": "♣フラワーガーデン",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1038684": {
    "ko": "♣ 풀잎",
@@ -12034,9 +12034,9 @@
   },
   "1038921": {
    "ko": "♣ R.I.P. 발자국",
-   "ja": "♣R.I.P.足あと",
-   "official": false,
-   "source": "translation"
+   "ja": "♣RIPの足あと",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1038922": {
    "ko": "♣ 날벼락 발자국",
@@ -12395,8 +12395,8 @@
   "1039678": {
    "ko": "소녀 미카베어 변신 망토",
    "ja": "少女ミカベア変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1039679": {
    "ko": "크레미노 변신 망토",
@@ -12407,8 +12407,8 @@
   "1039680": {
    "ko": "소년 루시베어 변신 망토",
    "ja": "少年ルシベア変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1039681": {
    "ko": "야식령 변신 망토",
@@ -14177,9 +14177,9 @@
   },
   "1041887": {
    "ko": "♣ 빙글빙글 팽이삐",
-   "ja": "♣くるくるコマッピ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ゼリッピ独楽ッピ!",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random01.aspx?sn=240"
   },
   "1041888": {
    "ko": "♣ 성스러운 빛",
@@ -14509,9 +14509,9 @@
   },
   "1042248": {
    "ko": "♣ 귀신삐 발자국",
-   "ja": "♣お化けッピ足あと",
-   "official": false,
-   "source": "translation"
+   "ja": "♣お化けゼリッピの足あと",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random01.aspx?sn=240"
   },
   "1042249": {
    "ko": "♣ 치킨생각",
@@ -14539,9 +14539,9 @@
   },
   "1042253": {
    "ko": "♣ 연날리기",
-   "ja": "♣凧揚げ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ゼリッピ凧あげ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=151539&p=1"
   },
   "1042254": {
    "ko": "♣ 반짝반짝 무지개",
@@ -14702,9 +14702,9 @@
   },
   "1042388": {
    "ko": "♣ 장미 큐브 발자국",
-   "ja": "♣バラキューブ足あと",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ローズキューブ足あと",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1042390": {
    "ko": "♣ 빛나는 존재감",
@@ -15104,15 +15104,15 @@
   },
   "1043001": {
    "ko": "♣ 할로윈 리본 머리띠",
-   "ja": "♣ハロウィンリボンヘアバンド",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ハロウィンのリボンカチューシャ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1043002": {
    "ko": "♣ 할로윈 가을빛 우산",
-   "ja": "♣ハロウィン秋色傘",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ハロウィンの秋色の傘",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1043014": {
    "ko": "♣ 타탄체크 백팩",
@@ -15254,21 +15254,21 @@
   },
   "1043071": {
    "ko": "금빛 은하 레이피어",
-   "ja": "金色銀河細剣",
+   "ja": "銀河ノ細剣",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%BA%D9%B7%F5"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043072": {
    "ko": "금빛 은하 소드",
-   "ja": "金色銀河長剣",
+   "ja": "銀河ノ長剣",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%C4%B9%B7%F5"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043073": {
    "ko": "금빛 은하 시미터",
-   "ja": "金色銀河刀",
+   "ja": "銀河ノ刀",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%C5%E1"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043104": {
    "ko": "♣ 돈다발",
@@ -16196,9 +16196,9 @@
   },
   "1044696": {
    "ko": "♣ 할로윈 호박사탕",
-   "ja": "♣ハロウィンカボチャ飴",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ハロウィンカボチャキャンディー",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1044697": {
    "ko": "♣ 매리골드 현관문",
@@ -16610,9 +16610,9 @@
   },
   "1045063": {
    "ko": "검은 스노피카 변신 망토",
-   "ja": "黒いスノピカ変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "黒卯変身マント",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=151942"
   },
   "1045068": {
    "ko": "♣ 나르비크 선글라스",
@@ -17385,20 +17385,20 @@
   "1046524": {
    "ko": "하트리본 (세검)",
    "ja": "ハートリボン(細剣)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046525": {
    "ko": "하트리본 (장검)",
    "ja": "ハートリボン(長剣)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046526": {
    "ko": "하트리본 (평도)",
    "ja": "ハートリボン(刀)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046559": {
    "ko": "♣ 뱀파이어 외눈 마스크",
@@ -18254,33 +18254,33 @@
   },
   "1048009": {
    "ko": "♣ 청사 갓",
-   "ja": "♣青蛇カッ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣蒼蛇笠",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154887"
   },
   "1048010": {
    "ko": "♣ 청사 선글라스",
-   "ja": "♣青蛇サングラス",
-   "official": false,
-   "source": "translation"
+   "ja": "♣蒼蛇サングラス",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154887"
   },
   "1048011": {
    "ko": "♣ 청사 도포",
-   "ja": "♣青蛇トポ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣蒼蛇道袍",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154887"
   },
   "1048012": {
    "ko": "♣ 청사의 기운",
-   "ja": "♣青蛇の気",
-   "official": false,
-   "source": "translation"
+   "ja": "♣蒼蛇オーラ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154887"
   },
   "1048013": {
    "ko": "♣ 청사 발자국",
-   "ja": "♣青蛇足あと",
-   "official": false,
-   "source": "translation"
+   "ja": "♣蒼蛇の足あと",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154887"
   },
   "1048014": {
    "ko": "♣ 마카 고양이 기지개",
@@ -18739,33 +18739,33 @@
   },
   "1048359": {
    "ko": "♣ 영염의 적마 투전투구",
-   "ja": "♣霊炎の赤魔投戦兜",
-   "official": false,
-   "source": "translation"
+   "ja": "♣緋馬の怪火の戦闘兜",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154938"
   },
   "1048360": {
    "ko": "♣ 영염의 적마 전투견갑",
-   "ja": "♣霊炎の赤魔戦闘肩当て",
-   "official": false,
-   "source": "translation"
+   "ja": "♣緋馬の怪火の戦闘肩甲",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154938"
   },
   "1048361": {
    "ko": "♣ 영염의 적마 혈익",
-   "ja": "♣霊炎の赤魔血翼",
-   "official": false,
-   "source": "translation"
+   "ja": "♣緋馬の怪火の血翼",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154938"
   },
   "1048362": {
    "ko": "♣ 영염의 적마 승화염",
-   "ja": "♣霊炎の赤魔昇る炎",
-   "official": false,
-   "source": "translation"
+   "ja": "♣緋馬の怪火の昇華炎",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154938"
   },
   "1048363": {
    "ko": "♣ 영염의 적마 궤적",
-   "ja": "♣霊炎の赤魔軌跡",
-   "official": false,
-   "source": "translation"
+   "ja": "♣緋馬の怪火の軌跡",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154938"
   },
   "1048369": {
    "ko": "해변의 보물 사냥꾼 모자",
@@ -18799,33 +18799,33 @@
   },
   "1048379": {
    "ko": "♣ 여름 여행 헬멧",
-   "ja": "♣夏旅行ヘルメット",
-   "official": false,
-   "source": "translation"
+   "ja": "♣秋風のヘルメット",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155075"
   },
   "1048380": {
    "ko": "♣ 여름 여행 카메라",
-   "ja": "♣夏旅行カメラ",
-   "official": false,
-   "source": "translation"
+   "ja": "♣秋風のカメラ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155075"
   },
   "1048381": {
    "ko": "♣ 여름 여행 백팩",
-   "ja": "♣夏旅行バックパック",
-   "official": false,
-   "source": "translation"
+   "ja": "♣秋風のバックパック",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155075"
   },
   "1048382": {
    "ko": "♣ 여름 여행 바이크",
-   "ja": "♣夏旅行バイク",
-   "official": false,
-   "source": "translation"
+   "ja": "♣秋風のバイク",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155075"
   },
   "1048383": {
    "ko": "♣ 여름 여행 발자국",
-   "ja": "♣夏旅行足あと",
-   "official": false,
-   "source": "translation"
+   "ja": "♣秋風の足あと",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155075"
   },
   "1048384": {
    "ko": "네온 글리치 캡",
@@ -19207,9 +19207,9 @@
   },
   "1060984": {
    "ko": "네냐플 하복 (루시안)",
-   "ja": "ネニャプル夏服(ルシアン)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(ルシアン)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061016": {
    "ko": "검정 토끼 잠옷 (루시안) E",
@@ -20833,15 +20833,15 @@
   },
   "1043074": {
    "ko": "금빛 은하 페이크소드",
-   "ja": "金色銀河太刀",
+   "ja": "銀河ノ太刀",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%C2%C0%C5%E1"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043075": {
    "ko": "금빛 은하 블레이드",
-   "ja": "金色銀河大剣",
+   "ja": "銀河ノ大剣",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%C2%E7%B7%F5"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044085": {
    "ko": "보노보노 숲의 기념품 (태도)",
@@ -20876,14 +20876,14 @@
   "1046527": {
    "ko": "하트리본 (태도)",
    "ja": "ハートリボン(太刀)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046528": {
    "ko": "하트리본 (대검)",
    "ja": "ハートリボン(大剣)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047349": {
    "ko": "검돌이(태도)",
@@ -20923,9 +20923,9 @@
   },
   "1060985": {
    "ko": "네냐플 하복 (보리스)",
-   "ja": "ネニャプル夏服(ボリス)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(ボリス)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061017": {
    "ko": "검정 토끼 잠옷 (보리스) E",
@@ -21829,21 +21829,21 @@
   },
   "1043083": {
    "ko": "금빛 은하 대거",
-   "ja": "金色銀河短剣",
+   "ja": "銀河ノ短剣",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%C3%BB%B7%F5"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043084": {
    "ko": "금빛 은하 나이프",
-   "ja": "金色銀河短刀",
+   "ja": "銀河ノ短刀",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%C3%BB%C5%E1"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043085": {
    "ko": "금빛 은하 액스",
-   "ja": "金色銀河斧",
+   "ja": "銀河ノ斧",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%C9%E0"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044094": {
    "ko": "보노보노 숲의 기념품 (단검)",
@@ -21896,20 +21896,20 @@
   "1046536": {
    "ko": "하트리본 (단검)",
    "ja": "ハートリボン(短剣)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046537": {
    "ko": "하트리본 (단도)",
    "ja": "ハートリボン(短刀)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046538": {
    "ko": "하트리본 (도끼)",
    "ja": "ハートリボン(斧)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047355": {
    "ko": "이누타데의 방망이(단도)",
@@ -21961,9 +21961,9 @@
   },
   "1060995": {
    "ko": "네냐플 하복 (나야)",
-   "ja": "ネニャプル夏服(ナヤ)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(ナヤ)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061026": {
    "ko": "검정 토끼 잠옷 (나야트레이) E",
@@ -23071,9 +23071,9 @@
   },
   "1032676": {
    "ko": "판타지아 유니폼",
-   "ja": "ファンタジアユニフォーム",
-   "official": false,
-   "source": "translation"
+   "ja": "ファンタジアのユニフォーム",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154614"
   },
   "1033511": {
    "ko": "벚꽃비 의복 - 인 (아나이스)",
@@ -23197,15 +23197,15 @@
   },
   "1043092": {
    "ko": "금빛 은하 셉터",
-   "ja": "金色銀河王笏",
+   "ja": "銀河ノ王笏",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%BB%A5%D7%A5%BF%A1%BC"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043093": {
    "ko": "금빛 은하 핸드벨",
-   "ja": "金色銀河手鐘",
+   "ja": "銀河ノ手鐘",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%CF%A5%F3%A5%C9%A5%D9%A5%EB"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044103": {
    "ko": "보노보노 숲의 기념품 (셉터)",
@@ -23240,14 +23240,14 @@
   "1046545": {
    "ko": "하트리본 (셉터)",
    "ja": "ハートリボン(セプター)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046546": {
    "ko": "하트리본 (핸드벨)",
    "ja": "ハートリボン(ハンドベル)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047357": {
    "ko": "맨드레이크 조림(핸드벨)",
@@ -23287,9 +23287,9 @@
   },
   "1060996": {
    "ko": "네냐플 하복 (아나이스)",
-   "ja": "ネニャプル夏服(アナイス)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(アナイス)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061027": {
    "ko": "검정 토끼 잠옷 (아나이스) E",
@@ -24169,9 +24169,9 @@
   },
   "1043080": {
    "ko": "금빛 은하 스태프",
-   "ja": "金色銀河魔杖",
+   "ja": "銀河ノ魔杖",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%CB%E2%BE%F3"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044091": {
    "ko": "보노보노 숲의 기념품 (스태프)",
@@ -24193,9 +24193,9 @@
   },
   "1046533": {
    "ko": "하트리본 (스태프)",
-   "ja": "ハートリボン(魔杖)",
-   "official": false,
-   "source": "translation"
+   "ja": "ハートリボン(スタッフ)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047354": {
    "ko": "암브로시아(스태프)",
@@ -24223,9 +24223,9 @@
   },
   "1060997": {
    "ko": "네냐플 하복 (클로에)",
-   "ja": "ネニャプル夏服(クロエ)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(クロエ)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061028": {
    "ko": "검정 토끼 잠옷 (클로에) E",
@@ -24817,15 +24817,15 @@
   },
   "1043096": {
    "ko": "금빛 은하 사이드",
-   "ja": "金色銀河大鎌",
+   "ja": "銀河ノ大鎌",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%B5%A5%A4%A5%BA"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043097": {
    "ko": "금빛 은하 해머",
-   "ja": "金色銀河大槌",
+   "ja": "銀河ノ大槌",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%CF%A5%F3%A5%DE%A1%BC"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044111": {
    "ko": "보노보노 숲의 기념품 (사이드)",
@@ -24860,14 +24860,14 @@
   "1046549": {
    "ko": "하트리본 (사이드)",
    "ja": "ハートリボン(サイズ)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046550": {
    "ko": "하트리본 (해머)",
    "ja": "ハートリボン(ハンマー)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047358": {
    "ko": "나마리의 도끼(사이드)",
@@ -24907,9 +24907,9 @@
   },
   "1060998": {
    "ko": "네냐플 하복 (벤야)",
-   "ja": "ネニャプル夏服(ベンヤ)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(ベンヤ)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061029": {
    "ko": "검정 토끼 잠옷 (벤야) E",
@@ -25585,15 +25585,15 @@
   },
   "1043094": {
    "ko": "금빛 은하 글라디우스",
-   "ja": "金色銀河物理双剣",
+   "ja": "銀河ノ物理双剣",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%CA%AA%CD%FD%C1%D0%B7%F5"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043095": {
    "ko": "금빛 은하 크리스",
-   "ja": "金色銀河魔法双剣",
+   "ja": "銀河ノ魔法双剣",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%CB%E2%CB%A1%C1%D0%B7%F5"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044109": {
    "ko": "보노보노 숲의 기념품 (물리검)",
@@ -25622,14 +25622,14 @@
   "1046547": {
    "ko": "하트리본 (티엘라)",
    "ja": "ハートリボン(ティエラ)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046548": {
    "ko": "하트리본 (찬트)",
    "ja": "ハートリボン(チャント)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047359": {
    "ko": "아세비이즈츠미의 수리검(물리검)(마법검)",
@@ -25675,9 +25675,9 @@
   },
   "1060999": {
    "ko": "네냐플 하복 (이솔렛)",
-   "ja": "ネニャプル夏服(イソレット)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(イソレット)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061030": {
    "ko": "검정 토끼 잠옷 (이솔렛) E",
@@ -26870,8 +26870,8 @@
   "1028137": {
    "ko": "탄생석(토템)",
    "ja": "誕生石(トーテム)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=147724&p=2"
   },
   "1028138": {
    "ko": "뮤직(토템)",
@@ -27007,9 +27007,9 @@
   },
   "1043098": {
    "ko": "금빛 은하 토템",
-   "ja": "金色銀河紋章",
+   "ja": "銀河ノ紋章",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%C8%A1%BC%A5%C6%A5%E0"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044113": {
    "ko": "보노보노 숲의 기념품 (토템)",
@@ -27026,8 +27026,8 @@
   "1046551": {
    "ko": "하트리본 (토템)",
    "ja": "ハートリボン(トーテム)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047360": {
    "ko": "마릴리에(토템)",
@@ -27055,9 +27055,9 @@
   },
   "1061000": {
    "ko": "네냐플 하복 (로아미니)",
-   "ja": "ネニャプル夏服(ロアミニ)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(ロアミニ)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061031": {
    "ko": "검정 토끼 잠옷 (로아미니) E",
@@ -27445,9 +27445,9 @@
   },
   "1043099": {
    "ko": "금빛 은하 핸드런처",
-   "ja": "金色銀河小擲弾銃",
+   "ja": "銀河ノ小擲弾銃",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%CF%A5%F3%A5%C9%A5%E9%A5%F3%A5%C1%A5%E3%A1%BC"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044114": {
    "ko": "보노보노 숲의 기념품 (핸드런처)",
@@ -27464,8 +27464,8 @@
   "1046552": {
    "ko": "하트리본 (핸드런처)",
    "ja": "ハートリボン(ハンドランチャー)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047361": {
    "ko": "미믹의 발톱(핸드런처)",
@@ -27493,9 +27493,9 @@
   },
   "1061001": {
    "ko": "네냐플 하복 (녹턴)",
-   "ja": "ネニャプル夏服(ノクターン)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(ノクターン)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061032": {
    "ko": "검정 토끼 잠옷 (녹턴) E",
@@ -27883,9 +27883,9 @@
   },
   "1043100": {
    "ko": "금빛 은하 아밍소드",
-   "ja": "金色銀河刀剣",
+   "ja": "銀河ノ刀剣",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%A2%A1%BC%A5%DF%A5%F3%A5%B0%A5%BD%A1%BC%A5%C9"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044115": {
    "ko": "보노보노 숲의 기념품 (아밍소드)",
@@ -27902,8 +27902,8 @@
   "1046553": {
    "ko": "하트리본 (아밍소드)",
    "ja": "ハートリボン(アーミングソード)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047362": {
    "ko": "검돌이(아밍소드)",
@@ -27931,9 +27931,9 @@
   },
   "1061002": {
    "ko": "네냐플 하복 (리체)",
-   "ja": "ネニャプル夏服(リーチェ)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(リーチェ)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061033": {
    "ko": "검정 토끼 잠옷 (리체) E",
@@ -28304,8 +28304,8 @@
   "1046554": {
    "ko": "하트리본 (소드셰이프)",
    "ja": "ハートリボン(ソードシェイプ)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046600": {
    "ko": "네냐플 교복 (예프넨)",
@@ -28405,9 +28405,9 @@
   },
   "1061003": {
    "ko": "네냐플 하복 (예프넨)",
-   "ja": "ネニャプル夏服(イェフネン)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(イェフネン)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061034": {
    "ko": "검정 토끼 잠옷 (예프넨) E",
@@ -28549,15 +28549,15 @@
   },
   "1033870": {
    "ko": "서스펜더 작업복(안경)",
-   "ja": "サスペンダー作業服(眼鏡)",
-   "official": false,
-   "source": "translation"
+   "ja": "サスペンダー作業着(メガネ)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154614"
   },
   "1033871": {
    "ko": "서스펜더 작업복",
-   "ja": "サスペンダー作業服",
-   "official": false,
-   "source": "translation"
+   "ja": "サスペンダー作業着",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154614"
   },
   "1034654": {
    "ko": "오를란느 제복(막시민, 안경X)",
@@ -28663,15 +28663,15 @@
   },
   "1060986": {
    "ko": "네냐플 하복 (막시민, 안경O)",
-   "ja": "ネニャプル夏服(マキシミン,メガネO)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(マキシミン、メガネあり)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1060987": {
    "ko": "네냐플 하복 (막시민, 안경X)",
-   "ja": "ネニャプル夏服(マキシミン,メガネX)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(マキシミン、メガネなし)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061018": {
    "ko": "검정 토끼 잠옷 (막시민) E",
@@ -28861,15 +28861,15 @@
   },
   "1043076": {
    "ko": "금빛 은하 스틱",
-   "ja": "金色銀河棒",
+   "ja": "銀河ノ棒",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%CB%C0"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043077": {
    "ko": "금빛 은하 스피어",
-   "ja": "金色銀河槍",
+   "ja": "銀河ノ槍",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%C1%E4"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044087": {
    "ko": "보노보노 숲의 기념품 (봉)",
@@ -28904,14 +28904,14 @@
   "1046529": {
    "ko": "하트리본 (봉)",
    "ja": "ハートリボン(棒)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046530": {
    "ko": "하트리본 (창)",
    "ja": "ハートリボン(槍)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047351": {
    "ko": "파린의 메이스(창)",
@@ -28951,9 +28951,9 @@
   },
   "1060988": {
    "ko": "네냐플 하복 (시벨린)",
-   "ja": "ネニャプル夏服(シベリン)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(シベリン)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061019": {
    "ko": "검정 토끼 잠옷 (시벨린) E",
@@ -29809,15 +29809,15 @@
   },
   "1043086": {
    "ko": "금빛 은하 스몰소드",
-   "ja": "金色銀河小剣",
+   "ja": "銀河ノ小剣",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%B9%A5%E2%A1%BC%A5%EB%A5%BD%A1%BC%A5%C9"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043087": {
    "ko": "금빛 은하 완드",
-   "ja": "金色銀河指揮杖",
+   "ja": "銀河ノ杖",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%EF%A5%F3%A5%C9"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044097": {
    "ko": "보노보노 숲의 기념품 (스몰소드)",
@@ -29846,14 +29846,14 @@
   "1046539": {
    "ko": "하트리본 (스몰소드)",
    "ja": "ハートリボン(スモールソード)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046540": {
    "ko": "하트리본 (완드)",
    "ja": "ハートリボン(ワンド)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047838": {
    "ko": "코가라시(스몰소드)",
@@ -29887,9 +29887,9 @@
   },
   "1060989": {
    "ko": "네냐플 하복 (조슈아)",
-   "ja": "ネニャプル夏服(ジョシュア)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(ジョシュア)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061020": {
    "ko": "검정 토끼 잠옷 (조슈아) E",
@@ -31345,15 +31345,15 @@
   },
   "1043088": {
    "ko": "금빛 은하 피스톨",
-   "ja": "金色銀河銃",
+   "ja": "銀河ノ物理銃",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%CA%AA%CD%FD%BD%C6"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043089": {
    "ko": "금빛 은하 마나피스톨",
-   "ja": "金色銀河魔銃",
+   "ja": "銀河ノ魔法銃",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%CB%E2%CB%A1%BD%C6"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044099": {
    "ko": "보노보노 숲의 기념품 (물리총)",
@@ -31382,14 +31382,14 @@
   "1046541": {
    "ko": "하트리본 (물리총)",
    "ja": "ハートリボン(物理銃)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046542": {
    "ko": "하트리본 (마법총)",
    "ja": "ハートリボン(魔法銃)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047352": {
    "ko": "와이번모양의 사역마(총)",
@@ -31429,9 +31429,9 @@
   },
   "1060990": {
    "ko": "네냐플 하복 (란지에)",
-   "ja": "ネニャプル夏服(ランジエ)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(ランジエ)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061021": {
    "ko": "검정 토끼 잠옷 (란지에) E",
@@ -32323,15 +32323,15 @@
   },
   "1043090": {
    "ko": "금빛 은하 카라",
-   "ja": "金色銀河刃",
+   "ja": "銀河ノ刃",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%AB%A1%BC%A5%E9"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043091": {
    "ko": "금빛 은하 클로",
-   "ja": "金色銀河爪",
+   "ja": "銀河ノ爪",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%A5%AF%A5%ED%A1%BC"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044101": {
    "ko": "보노보노 숲의 기념품 (카라)",
@@ -32360,14 +32360,14 @@
   "1046543": {
    "ko": "하트리본 (카라)",
    "ja": "ハートリボン(カーラ)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046544": {
    "ko": "하트리본 (클로)",
    "ja": "ハートリボン(クロー)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047356": {
    "ko": "거대 개구리 가죽(클로)",
@@ -32407,9 +32407,9 @@
   },
   "1060991": {
    "ko": "네냐플 하복 (이자크)",
-   "ja": "ネニャプル夏服(イサック)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(イサック)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061022": {
    "ko": "검정 토끼 잠옷 (이자크) E",
@@ -33271,15 +33271,15 @@
   },
   "1043078": {
    "ko": "금빛 은하 휩",
-   "ja": "金色銀河鞭",
+   "ja": "銀河ノ鞭",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%CA%DC"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043079": {
    "ko": "금빛 은하 플레일",
-   "ja": "金色銀河連接棍",
+   "ja": "銀河ノ連接棍",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%CF%A2%C0%DC%DB%FE"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044089": {
    "ko": "보노보노 숲의 기념품 (채찍)",
@@ -33308,14 +33308,14 @@
   "1046531": {
    "ko": "하트리본 (채찍)",
    "ja": "ハートリボン(鞭)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046532": {
    "ko": "하트리본 (플레일)",
    "ja": "ハートリボン(連接棍)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047353": {
    "ko": "무국적풍 성수(채찍)",
@@ -33355,9 +33355,9 @@
   },
   "1060992": {
    "ko": "네냐플 하복 (밀라)",
-   "ja": "ネニャプル夏服(ミラ)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(ミラ)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061023": {
    "ko": "검정 토끼 잠옷 (밀라) E",
@@ -34112,8 +34112,8 @@
   "1039085": {
    "ko": "아스테리아 로브",
    "ja": "アステリアローブ",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154614"
   },
   "1039715": {
    "ko": "아발론 로드",
@@ -34207,15 +34207,15 @@
   },
   "1043081": {
    "ko": "금빛 은하 로드",
-   "ja": "金色銀河聖杖",
+   "ja": "銀河ノ聖杖",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%C0%BB%BE%F3"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1043082": {
    "ko": "금빛 은하 메이스",
-   "ja": "金色銀河戦杖",
+   "ja": "銀河ノ戦杖",
    "official": true,
-   "source": "https://talewiki.com/?Item/%C9%F0%B4%EF/%C0%EF%BE%F3"
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149971"
   },
   "1044092": {
    "ko": "보노보노 숲의 기념품 (로드)",
@@ -34250,14 +34250,14 @@
   "1046534": {
    "ko": "하트리본 (로드)",
    "ja": "ハートリボン(聖杖)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1046535": {
    "ko": "하트리본 (메이스)",
    "ja": "ハートリボン(戦杖)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154899"
   },
   "1047833": {
    "ko": "에스텔 로드 (로드)",
@@ -34291,9 +34291,9 @@
   },
   "1060993": {
    "ko": "네냐플 하복 (티치엘)",
-   "ja": "ネニャプル夏服(ティチエル)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(ティチエル)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061024": {
    "ko": "검정 토끼 잠옷 (티치엘) E",
@@ -35029,9 +35029,9 @@
   },
   "1032675": {
    "ko": "로아테 미니드레스",
-   "ja": "ロアテミニドレス",
-   "official": false,
-   "source": "translation"
+   "ja": "ロアテのミニドレス",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=154614"
   },
   "1033509": {
    "ko": "벚꽃비 의복 - 인 (이스핀)",
@@ -35107,9 +35107,9 @@
   },
   "1060994": {
    "ko": "네냐플 하복 (이스핀)",
-   "ja": "ネニャプル夏服(イスピン)",
-   "official": false,
-   "source": "translation"
+   "ja": "ネニャフル夏服(イスピン)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=155057"
   },
   "1061025": {
    "ko": "검정 토끼 잠옷 (이스핀) E",
@@ -36599,14 +36599,16 @@
  "meta": {
   "total_items": 5846,
   "total_hair": 245,
-  "official_matched": 2049,
+  "official_matched": 2186,
   "official_collected": 611,
-  "talewiki_weapon_matched": 1685,
+  "talewiki_weapon_matched": 1655,
   "talewiki_hair_matched": 97,
-  "nexon_official_matched": 364,
+  "nexon_official_matched": 531,
   "nexon_treasurebox_matched": 267,
   "nexon_treasurebox_changed": 180,
   "nexon_mugen_matched": 31,
-  "nexon_seiya_hoshiakari_matched": 19
+  "nexon_seiya_hoshiakari_matched": 19,
+  "nexon_scan_matched": 167,
+  "nexon_scan_changed": 114
  }
 }
