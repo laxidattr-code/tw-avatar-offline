@@ -36612,6 +36612,122 @@
   "nexon_scan_changed": 114,
   "nexon_continue_matched": 44,
   "nexon_continue_changed": 34,
-  "nexon_corona_matched": 16
+  "nexon_corona_matched": 16,
+  "talewiki_face_matched": 40
+ },
+ "face": {
+  "eye_styles": {
+   "영롱하게 빛나는 눈": {
+    "ja": "シャインレンズ",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "오드 아이": {
+    "ja": "オッドアイレンズ",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "초점 없는 눈": {
+    "ja": "うつろレンズ",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "고양이 눈": {
+    "ja": "猫目レンズ",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "반짝이는 눈": {
+    "ja": "きらめきレンズ",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   }
+  },
+  "eye_colors": {
+   "갈색": {
+    "ja": "ブラウン",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "보라색": {
+    "ja": "パープル",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "분홍색": {
+    "ja": "ピンク",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "초록색": {
+    "ja": "グリーン",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "파란색": {
+    "ja": "ブルー",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "자주, 연두": {
+    "ja": "パープル&グリーン",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "보라, 파랑": {
+    "ja": "パープル&ブルー",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "분홍, 파랑": {
+    "ja": "ピンク&マリンブルー",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "청록, 분홍": {
+    "ja": "ライトブルー&ライトピンク",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "파랑, 초록": {
+    "ja": "ブルー&グリーン",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "빨간색": {
+    "ja": "レッド",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "주황색": {
+    "ja": "アンティークレッド",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "청록색": {
+    "ja": "ブルーグリーン",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "회색": {
+    "ja": "グレイ",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "노란색": {
+    "ja": "イエロー",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   },
+   "검정색": {
+    "ja": "ブラック",
+    "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Eye"
+   }
+  },
+  "lip": {
+   "product": "基本リップ",
+   "colors": {
+    "보라색 립스틱": {
+     "ja": "パープルリップ",
+     "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Lip"
+    },
+    "주황색 립스틱": {
+     "ja": "ピンクリップ",
+     "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Lip"
+    },
+    "초록색 립스틱": {
+     "ja": "グリーンリップ",
+     "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Lip"
+    },
+    "파랑색 립스틱": {
+     "ja": "ブルーリップ",
+     "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Lip"
+    },
+    "기본색": {
+     "ja": "デフォルトカラー",
+     "source": "https://talewiki.com/?%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3%A5%BC%A5%B7%A5%E7%A5%C3%A5%D7#Lip"
+    }
+   }
+  }
  }
 }
