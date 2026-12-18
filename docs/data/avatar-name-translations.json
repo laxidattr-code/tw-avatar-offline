@@ -446,9 +446,9 @@
   },
   "1023806": {
    "ko": "옵시아노스 변신 망토",
-   "ja": "オプシアノス変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "オブシアノース変身マント",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=202"
   },
   "1024831": {
    "ko": "그림자 시클 변신망토",
@@ -603,14 +603,14 @@
   "1028642": {
    "ko": "릴리로즈 변신 망토",
    "ja": "リリーローズ変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=202"
   },
   "1028643": {
    "ko": "블랙 릴리로즈 변신 망토",
    "ja": "ブラックリリーローズ変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=202"
   },
   "1028644": {
    "ko": "줄리앙 변신 망토",
@@ -722,15 +722,15 @@
   },
   "1032266": {
    "ko": "리브 아니타 변신 망토",
-   "ja": "リブアニータ変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "リブ・アニタ変身マント",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=202"
   },
   "1032267": {
    "ko": "아카드 네르갈 변신 망토",
-   "ja": "アッカドネルガル変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "アカド・ネルガル変身マント",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=202"
   },
   "1032394": {
    "ko": "아모르 변신 망토",
@@ -842,9 +842,9 @@
   },
   "1032412": {
    "ko": "우르르 변신 망토",
-   "ja": "ごろごろ変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "ウルル変身マント",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=202"
   },
   "1032413": {
    "ko": "우르르 쾅쾅 변신 망토",
@@ -1209,9 +1209,9 @@
   },
   "1036064": {
    "ko": "♣ 단감 모자",
-   "ja": "♣甘柿帽子",
-   "official": false,
-   "source": "translation"
+   "ja": "♣柿帽子",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036065": {
    "ko": "♣ 밤송이",
@@ -1606,9 +1606,9 @@
   },
   "1036166": {
    "ko": "♣ 동백 모자",
-   "ja": "♣ツバキ帽子",
-   "official": false,
-   "source": "translation"
+   "ja": "♣椿乃和帽",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=148101"
   },
   "1036167": {
    "ko": "♣ 육망성",
@@ -1968,9 +1968,9 @@
   },
   "1036252": {
    "ko": "♣ 말괄량이",
-   "ja": "♣おてんば",
-   "official": false,
-   "source": "translation"
+   "ja": "♣おてんばリボン",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036258": {
    "ko": "♣ 스컬 헤어핀",
@@ -2587,9 +2587,9 @@
   },
   "1036448": {
    "ko": "♣ 파란 깃털 장식 모자",
-   "ja": "♣青い羽根装飾帽子",
-   "official": false,
-   "source": "translation"
+   "ja": "♣羽根飾り帽",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random01.aspx?sn=157"
   },
   "1036449": {
    "ko": "♣ 웨스턴 와일드",
@@ -3212,9 +3212,9 @@
   },
   "1036596": {
    "ko": "♣ 체크 리본",
-   "ja": "♣チェックリボン",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ギンガムチェックリボン",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036597": {
    "ko": "♣ 크로스 피어스",
@@ -4890,9 +4890,9 @@
   },
   "1036992": {
    "ko": "♣ 하오리",
-   "ja": "♣羽織",
-   "official": false,
-   "source": "translation"
+   "ja": "♣紅羽織",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?st=2&se=%e3%82%a2%e3%83%90%e3%82%bf%e3%83%bc&no=142833&p=2"
   },
   "1036993": {
    "ko": "♣ 앨리스 망토",
@@ -9684,9 +9684,9 @@
   },
   "1038276": {
    "ko": "♣ 링 이어링",
-   "ja": "♣リングイヤリング",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ハロウィンリングピアス",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1038277": {
    "ko": "♣ 밍크 숄",
@@ -11710,9 +11710,9 @@
   },
   "1038826": {
    "ko": "♣ 콕콕 까마귀",
-   "ja": "♣チクチクカラス",
-   "official": false,
-   "source": "translation"
+   "ja": "♣カアカア鴉",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=149733"
   },
   "1038827": {
    "ko": "♣ 유스티티아",
@@ -14876,9 +14876,9 @@
   },
   "1042498": {
    "ko": "♣ 할로윈 금빛 빗자루",
-   "ja": "♣ハロウィン金色ほうき",
-   "official": false,
-   "source": "translation"
+   "ja": "♣ハロウィンの輝くホウキ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=152206"
   },
   "1042512": {
    "ko": "미유 로제의 특제 수영복 (루시안)",
@@ -19099,27 +19099,27 @@
   },
   "1048489": {
    "ko": "나인하트 이펙트(블루)",
-   "ja": "ナインハートエフェクト(ブルー)",
-   "official": false,
-   "source": "translation"
+   "ja": "ナインハートエフェクト(青)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=302"
   },
   "1048490": {
    "ko": "나인하트 이펙트(퍼플)",
-   "ja": "ナインハートエフェクト(パープル)",
-   "official": false,
-   "source": "translation"
+   "ja": "ナインハートエフェクト(紫)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=302"
   },
   "1048491": {
    "ko": "나인하트 이펙트(레드)",
-   "ja": "ナインハートエフェクト(レッド)",
-   "official": false,
-   "source": "translation"
+   "ja": "ナインハートエフェクト(赤)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=302"
   },
   "1048492": {
    "ko": "나인하트 이펙트(옐로)",
-   "ja": "ナインハートエフェクト(イエロー)",
-   "official": false,
-   "source": "translation"
+   "ja": "ナインハートエフェクト(黄)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=302"
   },
   "1048505": {
    "ko": "겨울우체부 모자",
@@ -20551,9 +20551,9 @@
   },
   "1041035": {
    "ko": "어비스 방패",
-   "ja": "アビス盾",
-   "official": false,
-   "source": "translation"
+   "ja": "アビスシールド",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=244"
   },
   "1044260": {
    "ko": "이클립스 레이피어",
@@ -20575,9 +20575,9 @@
   },
   "1044300": {
    "ko": "이클립스 방패",
-   "ja": "エクリプス盾",
-   "official": false,
-   "source": "translation"
+   "ja": "エクリプスシールド",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=280"
   },
   "1047101": {
    "ko": "봉인된 페어리 피타 레이피어",
@@ -23125,9 +23125,9 @@
   },
   "1040131": {
    "ko": "나이트 파자마 (아나이스)",
-   "ja": "ナイトパジャマ(アナイス)",
-   "official": false,
-   "source": "translation"
+   "ja": "アナイスパジャマ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/newest.aspx?no=151493"
   },
   "1040543": {
    "ko": "수려한 한복 (아나이스)",
@@ -26221,15 +26221,15 @@
   },
   "1023680": {
    "ko": "레테 갈레노스(sub)",
-   "ja": "レテガレノス(sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "レーテ・ガレノス(sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=92"
   },
   "1023709": {
    "ko": "眞-레테 갈레노스(sub)",
-   "ja": "真-レテガレノス(sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "真・レーテ・ガレノス(sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=93"
   },
   "1024951": {
    "ko": "우라노스 프토시(sub)",
@@ -26383,15 +26383,15 @@
   },
   "1023682": {
    "ko": "레테 에이레네(sub)",
-   "ja": "レテエイレーネー(sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "レーテ・エイレーネ(sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=92"
   },
   "1023711": {
    "ko": "眞-레테 에이레네(sub)",
-   "ja": "真-レテエイレーネー(sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "真・レーテ・エイレーネ(sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=93"
   },
   "1024978": {
    "ko": "에다포스 에거시(sub)",
@@ -26521,9 +26521,9 @@
   },
   "1027025": {
    "ko": "아니마 물리검 (sub)",
-   "ja": "アニマ物理剣(sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "アニマ・アンドレアルフス(sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=94"
   },
   "1027026": {
    "ko": "아니마 마법검",
@@ -26533,9 +26533,9 @@
   },
   "1027027": {
    "ko": "아니마 마법검 (sub)",
-   "ja": "アニマ魔法剣(sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "アニマ・グラシャラボラス(sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=94"
   },
   "1027053": {
    "ko": "眞-아니마 물리검",
@@ -26545,9 +26545,9 @@
   },
   "1027054": {
    "ko": "眞-아니마 물리검 (Sub)",
-   "ja": "真-アニマ物理剣(Sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "真・アニマ・アンドレアルフス(sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=95"
   },
   "1027055": {
    "ko": "眞-아니마 마법검",
@@ -26557,9 +26557,9 @@
   },
   "1027056": {
    "ko": "眞-아니마 마법검 (Sub)",
-   "ja": "真-アニマ魔法剣(Sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "真・アニマ・グラシャラボラス(sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=95"
   },
   "1027082": {
    "ko": "가이아 물리검",
@@ -26617,9 +26617,9 @@
   },
   "1029206": {
    "ko": "아르카 블러드 물리검 (sub)",
-   "ja": "アルカブラッド物理剣(sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "アルカ・ブラッドフィジカルティエラ(sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=104"
   },
   "1029207": {
    "ko": "아르카 블러드 마법검",
@@ -26629,9 +26629,9 @@
   },
   "1029208": {
    "ko": "아르카 블러드 마법검 (sub)",
-   "ja": "アルカブラッド魔法剣(sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "アルカ・ブラッドマジックティエラ(sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=104"
   },
   "1030480": {
    "ko": "아카드 글라디우스",
@@ -26647,15 +26647,15 @@
   },
   "1030482": {
    "ko": "아카드 글라디우스(Sub)",
-   "ja": "アッカドグラディウス(Sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "アカドグラディウス(Sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=133"
   },
   "1030483": {
    "ko": "아카드 크리스(Sub)",
-   "ja": "アッカドクリス(Sub)",
-   "official": false,
-   "source": "translation"
+   "ja": "アカドクリス(Sub)",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=133"
   },
   "1034828": {
    "ko": "인퍼널 글라디우스",
@@ -26738,8 +26738,8 @@
   "1041019": {
    "ko": "어비스 글라디우스(Sub)",
    "ja": "アビスグラディウス(Sub)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=244"
   },
   "1041020": {
    "ko": "어비스 크리스",
@@ -26750,8 +26750,8 @@
   "1041021": {
    "ko": "어비스 크리스(Sub)",
    "ja": "アビスクリス(Sub)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=244"
   },
   "1044283": {
    "ko": "이클립스 글라디우스",
@@ -26762,8 +26762,8 @@
   "1044284": {
    "ko": "이클립스 글라디우스(Sub)",
    "ja": "エクリプスグラディウス(Sub)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=280"
   },
   "1044285": {
    "ko": "이클립스 크리스",
@@ -26774,8 +26774,8 @@
   "1044286": {
    "ko": "이클립스 크리스(Sub)",
    "ja": "エクリプスクリス(Sub)",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=280"
   },
   "1047124": {
    "ko": "봉인된 페어리 피타 글라디우스",
@@ -28208,8 +28208,8 @@
   "1041040": {
    "ko": "어비스 펜듈럼",
    "ja": "アビスペンデュラム",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=244"
   },
   "1044291": {
    "ko": "이클립스 아밍소드",
@@ -28220,8 +28220,8 @@
   "1044305": {
    "ko": "이클립스 펜듈럼",
    "ja": "エクリプスペンデュラム",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=280"
   },
   "1047132": {
    "ko": "봉인된 페어리 피타 아밍소드",
@@ -31063,15 +31063,15 @@
   },
   "1041036": {
    "ko": "어비스 수정구",
-   "ja": "アビス水晶玉",
-   "official": false,
-   "source": "translation"
+   "ja": "アビスクリスタル",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=244"
   },
   "1041037": {
    "ko": "어비스 스펠북",
    "ja": "アビススペルブック",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=244"
   },
   "1044275": {
    "ko": "이클립스 스몰소드",
@@ -31087,15 +31087,15 @@
   },
   "1044301": {
    "ko": "이클립스 수정구",
-   "ja": "エクリプス水晶玉",
-   "official": false,
-   "source": "translation"
+   "ja": "エクリプスクリスタル",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=280"
   },
   "1044302": {
    "ko": "이클립스 스펠북",
    "ja": "エクリプススペルブック",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/itemshop/random02.aspx?sn=280"
   },
   "1047116": {
    "ko": "봉인된 페어리 피타 스몰소드",
@@ -36599,16 +36599,18 @@
  "meta": {
   "total_items": 5846,
   "total_hair": 245,
-  "official_matched": 2186,
+  "official_matched": 2230,
   "official_collected": 611,
   "talewiki_weapon_matched": 1655,
   "talewiki_hair_matched": 97,
-  "nexon_official_matched": 531,
+  "nexon_official_matched": 575,
   "nexon_treasurebox_matched": 267,
   "nexon_treasurebox_changed": 180,
   "nexon_mugen_matched": 31,
   "nexon_seiya_hoshiakari_matched": 19,
   "nexon_scan_matched": 167,
-  "nexon_scan_changed": 114
+  "nexon_scan_changed": 114,
+  "nexon_continue_matched": 44,
+  "nexon_continue_changed": 34
  }
 }
