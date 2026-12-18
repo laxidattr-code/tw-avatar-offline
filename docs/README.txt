@@ -52,7 +52,7 @@ data フォルダは index.html と同じ場所に置いたままにしてくだ
 - data/avatar-name-translations.json … アイテム／ヘア名の翻訳辞書（下記）
 - data/avatar.csv … 入手先フィルタ／並び順
 - data/art/*.png … 全19キャラのキャラ絵（ファイル名は英字: benya.png 等）
-- data/icons/d/*.webp … アイコンシート（兜・頭・体・エフェクト・脚）
+- data/icons/d/*.webp … アイコンシート（兜・頭・体・効果・脚）
 - data/icons/t/*.webp … 変身マントのアイコンシート
 - data/icons/<キャラ番号>/*.webp … 全19キャラ分のアイコンシート
 
