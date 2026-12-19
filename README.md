@@ -43,3 +43,8 @@ ZIPの中から直接開いたり、`index.html` だけを移動したりしな�
 非公式のファンメイド・シミュレーターです。Nexon Koreaとは関係ありません。
 画像の著作権はNexon Koreaに帰属します。データ出典: TalesDB
 https://talesdb.xyz/simulator/avatar/
+
+## 追加機能
+
+- 2026-12-19 Discord共有ボタン（共有リンク＋画像コピー）
+- 2026-12-19 iPhoneでのPNG保存対応（共有シート／長押し保存）
