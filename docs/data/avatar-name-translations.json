@@ -18176,7 +18176,7 @@
   },
   "1047735": {
    "ko": "래피드 코스프레 귀",
-   "ja": "ラピッドコスプレ耳",
+   "ja": "ラピードコスプレ耳",
    "official": false,
    "source": "translation"
   },
@@ -18188,13 +18188,13 @@
   },
   "1047741": {
    "ko": "래피드 코스프레 체인",
-   "ja": "ラピッドコスプレチェーン",
+   "ja": "ラピードコスプレチェーン",
    "official": false,
    "source": "translation"
   },
   "1047743": {
    "ko": "래피드 코스프레 꼬리",
-   "ja": "ラピッドコスプレしっぽ",
+   "ja": "ラピードコスプレしっぽ",
    "official": false,
    "source": "translation"
   },
@@ -18236,21 +18236,21 @@
   },
   "1047864": {
    "ko": "유리 변신 망토",
-   "ja": "ガラス変身マント",
-   "official": false,
-   "source": "translation"
+   "ja": "ユーリ変身マント",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1047865": {
    "ko": "에스텔 변신 망토",
    "ja": "エステル変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1047866": {
    "ko": "프렌 변신 망토",
    "ja": "フレン変身マント",
-   "official": false,
-   "source": "translation"
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1048009": {
    "ko": "♣ 청사 갓",
@@ -21931,9 +21931,9 @@
   },
   "1047837": {
    "ko": "브레이브 베스페리아 (도끼)",
-   "ja": "ブレイブヴェスペリア(斧)",
-   "official": false,
-   "source": "translation"
+   "ja": "<凛々の明星>の斧",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1060052": {
    "ko": "하얀 토끼 잠옷 (나야트레이) E",
@@ -24877,9 +24877,9 @@
   },
   "1047847": {
    "ko": "브레이브 베스페리아 (사이드)",
-   "ja": "ブレイブヴェスペリア(サイズ)",
-   "official": false,
-   "source": "translation"
+   "ja": "<凛々の明星>のサイズ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1047848": {
    "ko": "칼로리안 해머 (망치)",
@@ -27037,9 +27037,9 @@
   },
   "1047849": {
    "ko": "브레이브 베스페리아 (토템)",
-   "ja": "ブレイブヴェスペリア(トーテム)",
-   "official": false,
-   "source": "translation"
+   "ja": "<凛々の明星>のトーテム",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1060057": {
    "ko": "하얀 토끼 잠옷 (로아미니) E",
@@ -27475,9 +27475,9 @@
   },
   "1047850": {
    "ko": "브레이브 베스페리아 (핸드 런처)",
-   "ja": "ブレイブヴェスペリア(ハンドランチャー)",
-   "official": false,
-   "source": "translation"
+   "ja": "<凛々の明星>のハンドランチャー",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1060058": {
    "ko": "하얀 토끼 잠옷 (녹턴) E",
@@ -31399,15 +31399,15 @@
   },
   "1047840": {
    "ko": "브레이브 베스페리아 (총)",
-   "ja": "ブレイブヴェスペリア(銃)",
-   "official": false,
-   "source": "translation"
+   "ja": "<凛々の明星>の物理銃",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1047841": {
    "ko": "브레이브 베스페리아 (마법총)",
-   "ja": "ブレイブヴェスペリア(魔法銃)",
-   "official": false,
-   "source": "translation"
+   "ja": "<凛々の明星>の魔法銃",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1060047": {
    "ko": "하얀 토끼 잠옷 (란지에) E",
@@ -32377,15 +32377,15 @@
   },
   "1047842": {
    "ko": "브레이브 베스페리아 (카라)",
-   "ja": "ブレイブヴェスペリア(カーラ)",
-   "official": false,
-   "source": "translation"
+   "ja": "<凛々の明星>のカーラ",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1047843": {
    "ko": "브레이브 베스페리아 (클로)",
-   "ja": "ブレイブヴェスペリア(クロー)",
-   "official": false,
-   "source": "translation"
+   "ja": "<凛々の明星>のクロー",
+   "official": true,
+   "source": "https://talesweaver.nexon.co.jp/notice/notice.aspx?no=153570"
   },
   "1060048": {
    "ko": "하얀 토끼 잠옷 (이자크) E",
@@ -36689,11 +36689,11 @@
  "meta": {
   "total_items": 5861,
   "total_hair": 245,
-  "official_matched": 2276,
+  "official_matched": 2287,
   "official_collected": 611,
   "talewiki_weapon_matched": 1655,
   "talewiki_hair_matched": 97,
-  "nexon_official_matched": 621,
+  "nexon_official_matched": 632,
   "nexon_treasurebox_matched": 267,
   "nexon_treasurebox_changed": 180,
   "nexon_mugen_matched": 31,
@@ -36705,7 +36705,8 @@
   "nexon_corona_matched": 16,
   "talewiki_face_matched": 40,
   "nexon_cosmic_galaxy_matched": 30,
-  "nexon_golden_galaxy_matched": 30
+  "nexon_golden_galaxy_matched": 30,
+  "nexon_rinrin_myojo_matched": 11
  },
  "face": {
   "eye_styles": {

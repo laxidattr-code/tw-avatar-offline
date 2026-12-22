@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.22.1",
-  "patchUrl": "https://drive.google.com/uc?id=1-uaCalLd_LwTSpFTJgIQFdNrfSbLRCxK&export=download",
-  "sha256": "7ac6681b202dbcd1a82b5e1fe2a1225a09b3df66fdc6a021486afd91aa55e460",
-  "notes": "新規アバター15点（黒い翼・ツインムーン）を追加"
+  "version": "2026.12.22.2",
+  "patchUrl": "https://drive.google.com/uc?id=1y49cIxZRQvzpsPzxkQbRaPAPMrgdSbht&export=download",
+  "sha256": "74d3f073739997b2a98d2d95580de365bf165fd2595d8190268af700251db74a",
+  "notes": "並び順のデフォルトを最新に変更（基本ボタンを削除）、凛々の明星への改名"
 }
