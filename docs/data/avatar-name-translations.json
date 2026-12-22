@@ -35122,6 +35122,96 @@
    "ja": "白トラパジャマ(イスピン)E",
    "official": false,
    "source": "translation"
+  },
+  "1048091": {
+   "ko": "♣ 검은 날개 안개",
+   "ja": "♣黒い翼の霧",
+   "official": false,
+   "source": "translation"
+  },
+  "1048092": {
+   "ko": "♣ 검은 날개 불티 발자국",
+   "ja": "♣黒い翼の火花足あと",
+   "official": false,
+   "source": "translation"
+  },
+  "1048102": {
+   "ko": "♣ 검은 날개 후드",
+   "ja": "♣黒い翼フード",
+   "official": false,
+   "source": "translation"
+  },
+  "1048103": {
+   "ko": "♣ 검은 날개 케이프",
+   "ja": "♣黒い翼ケープ",
+   "official": false,
+   "source": "translation"
+  },
+  "1048104": {
+   "ko": "♣ 검은 날개",
+   "ja": "♣黒い翼",
+   "official": false,
+   "source": "translation"
+  },
+  "1048498": {
+   "ko": "트윈문 스콜라 햇",
+   "ja": "ツインムーンスコラハット",
+   "official": false,
+   "source": "translation"
+  },
+  "1048499": {
+   "ko": "트윈문 스콜라 모노클",
+   "ja": "ツインムーンスコラモノクル",
+   "official": false,
+   "source": "translation"
+  },
+  "1048500": {
+   "ko": "트윈문 스콜라 로브",
+   "ja": "ツインムーンスコラローブ",
+   "official": false,
+   "source": "translation"
+  },
+  "1048501": {
+   "ko": "트윈문 루나 발자국",
+   "ja": "ツインムーンルナ足あと",
+   "official": false,
+   "source": "translation"
+  },
+  "1048502": {
+   "ko": "트윈문 스콜라 아스트로",
+   "ja": "ツインムーンスコラアストロ",
+   "official": false,
+   "source": "translation"
+  },
+  "1048503": {
+   "ko": "트윈문 나이트메어 케이프",
+   "ja": "ツインムーンナイトメアケープ",
+   "official": false,
+   "source": "translation"
+  },
+  "1048504": {
+   "ko": "트윈문 나이트메어 망토",
+   "ja": "ツインムーンナイトメアマント",
+   "official": false,
+   "source": "translation"
+  },
+  "1048511": {
+   "ko": "트윈문 나이트메어 후드",
+   "ja": "ツインムーンナイトメアフード",
+   "official": false,
+   "source": "translation"
+  },
+  "1048512": {
+   "ko": "트윈문 갤럭시 발자국",
+   "ja": "ツインムーンギャラクシー足あと",
+   "official": false,
+   "source": "translation"
+  },
+  "1048513": {
+   "ko": "트윈문 나이트메어 오르빗",
+   "ja": "ツインムーンナイトメアオービット",
+   "official": false,
+   "source": "translation"
   }
  },
  "hair": {
@@ -36597,7 +36687,7 @@
   }
  },
  "meta": {
-  "total_items": 5846,
+  "total_items": 5861,
   "total_hair": 245,
   "official_matched": 2276,
   "official_collected": 611,
