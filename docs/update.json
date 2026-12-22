@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.22.2",
-  "patchUrl": "https://drive.google.com/uc?id=1y49cIxZRQvzpsPzxkQbRaPAPMrgdSbht&export=download",
-  "sha256": "74d3f073739997b2a98d2d95580de365bf165fd2595d8190268af700251db74a",
-  "notes": "並び順のデフォルトを最新に変更（基本ボタンを削除）、凛々の明星への改名"
+  "version": "2026.12.22.3",
+  "patchUrl": "https://drive.google.com/uc?id=1CBdWdIh4wRK6r34L_E55MHHjUyQPoCGZ&export=download",
+  "sha256": "a77a8a4fa945fb60e74e603da26667750afe0d972bc34148b82c6440bdc754c8",
+  "notes": "キャッシュ対策（更新を自動で反映）と凛々の明星の表示修正"
 }
